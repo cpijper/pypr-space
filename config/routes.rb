@@ -1,10 +1,8 @@
 Rails.application.routes.draw do
   resource :session
   resources :passwords, param: :token
-  get "home", to: "posts#index", as: "pages_home"
-  get "about", to: "pages#about", as: "pages_about"
-  get "contact", to: "pages#contact", as: "pages_contact"
-  get "privacy", to: "pages#privacy", as: "pages_privacy"
+  get "home", to: "pages#about", as: "pages_about"
+
 
   get  "login", to: "sessions#new", as: "login"
   post "login", to: "sessions#create"
@@ -23,5 +21,5 @@ Rails.application.routes.draw do
   # get "service-worker" => "rails/pwa#service_worker", as: :pwa_service_worker
 
   # Defines the root path route ("/")
-  root "posts#index"
+  root "pages#about"
 end

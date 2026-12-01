@@ -2,7 +2,7 @@
 service: pypr-space
 
 # Name of the container image.
-image: cpypr/pypr-space
+image: cpijper/pypr-space
 
 # Use a persistent storage volume for sqlite database files and local Active Storage files.
 # Recommended to change this to a mounted volume path that is backed up off server.
@@ -23,7 +23,7 @@ servers:
 #
 # Note: If using Cloudflare, set encryption mode in SSL/TLS setting to "Full" to enable CF-to-app encryption.
 proxy:
-  ssl: true 
+  ssl: true
   host: pypr.space,pypr.nl,www.pypr.nl
   app_port: 80
   healthcheck:
@@ -35,7 +35,7 @@ proxy:
 registry:
   # Specify the registry server, if you're not using Docker Hub
   server: ghcr.io
-  username: cpypr
+  username: cpijper
 
   # Always use an access token rather than real password when possible.
   password:
